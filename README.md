@@ -9,9 +9,9 @@
 
 | 항목 | 링크                                                    |
 | --- |-------------------------------------------------------|
-| Swagger | [swagger](https://project.sb.sprint.learn.codeit.kr/sb/otboo/api/swagger-ui/index.html) |
+| Swagger | [Swagger UI](https://d1urpq66rj5swu.cloudfront.net/swagger-ui/index.html) |
 | 배포 주소 | [otboo 배포 주소](https://d1urpq66rj5swu.cloudfront.net/) |
-| 발표 자료 | 링크 확인 필요                                              |
+| 발표 자료 | [OTBOO 발표 자료 (PDF)](https://drive.google.com/drive/folders/14o30h-g72DOiXJpoQrLZ9K7wTXkSqaYy)  |
 
 ## 팀원 구성
 
@@ -20,9 +20,9 @@
 | 강다연 | 의상, 의상 속성, 자료·문서 정리         |
 | 김도형 | 피드, 팔로우                     |
 | 김정현 | 알림, DM, SSE, WebSocket, 이벤트 |
-| 박민재 | 사용자, 관리자, 인증, 로컬 분산 환경, ci  |
+| 박민재 | 사용자, 관리자, 인증, 로컬 분산 환경      |
 | 이소정 | 프로필, 날씨                     |
-| 이예은 | 의상 추천, cd/배포, 자료·문서 정리      |
+| 이예은 | 의상 추천, ci/cd, 배포, 자료·문서 정리  |
 
 ## 프로젝트 소개
 
